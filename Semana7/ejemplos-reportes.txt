@@ -1,0 +1,13 @@
+Ejemplo 1:
+{
+      "tipo": "Seguridad",
+        "descripcion": "Frecuentes hurtos recientemente"
+}
+
+Ejemplo 2:
+{
+      "tipo": "Espacio público",
+        "descripcion": "multiples vehículos particulares estacionan en espacio peatonal"
+}
+}
+}
